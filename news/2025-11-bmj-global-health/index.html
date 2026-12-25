@@ -10,7 +10,7 @@
         "description": "Personal website of Duilio Balsamo, computational social scientist at Bocconi University.",
         "headline": "2025 11 Bmj Global Health",
         
-        "sameAs": ["https://github.com/duiliobalsamo","https://www.linkedin.com/in/duilio-balsamo-209b0ba8","https://orcid.org/0000-0002-9678-5492"],
+        "sameAs": [null,"https://github.com/duiliobalsamo","https://www.linkedin.com/in/duilio-balsamo-209b0ba8","https://orcid.org/0000-0002-9678-5492"],
         
         "name": "Duilio Balsamo",
         "@context": "https://schema.org"
@@ -48,7 +48,7 @@ ninja.data = [{
           },
         },{id: "nav-cv",
           title: "CV",
-          description: "Positions, education, fellowships, and skills.",
+          description: "Positions, education, fellowships, and skills. The full CV is available as a PDF.",
           section: "Navigation",
           handler: () => {
             window.location.href = "/cv/";
@@ -92,6 +92,13 @@ ninja.data = [{
         section: 'Socials',
         handler: () => {
           window.open("mailto:%64%75%69%6C%69%6F.%62%61%6C%73%61%6D%6F@%75%6E%69%62%6F%63%63%6F%6E%69.%69%74", "_blank");
+        },
+      },{
+        id: 'social-cv',
+        title: 'CV',
+        section: 'Socials',
+        handler: () => {
+          window.open("/assets/pdf/duilio-balsamo-cv.pdf", "_blank");
         },
       },{
         id: 'social-github',
