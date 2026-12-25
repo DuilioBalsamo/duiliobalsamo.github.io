@@ -13,10 +13,8 @@ cv:
       username: duilio-balsamo-209b0ba8
 
   address:
-    street: Via Popoli Uniti 8
     city: Milan
     region: Lombardy
-    postalCode: "20125"
     countryCode: IT
 
   sections:
@@ -26,7 +24,7 @@ cv:
         area: Modeling and Data Science
         studyType: PhD
         start_date: 2019
-        end_date: 2021
+        end_date: 2022
         highlights:
           - 'Thesis: "The opioid epidemic through the lens of social media: mining digital traces for public health, pharmacovigilance, and rehabilitation."'
           - "Supervisors: Rossano Schifanella (Computer Science Dept., UniTo), Paolo Bajardi (ISI Foundation)."
@@ -63,7 +61,7 @@ cv:
       - company: Bocconi University
         position: Postdoctoral Researcher
         location: Milan, Italy
-        start_date: 2022
+        start_date: 2021
         end_date: present
         summary: DONDENA Centre for Research on Social Dynamics and Public Policy · BIDSA Bocconi Institute for Data Science and Analytics · HEAL Health Emergencies Analytics Lab.
         highlights:
@@ -122,7 +120,7 @@ cv:
     Skills:
       - name: Programming & Tools
         icon: fa-solid fa-code
-        keywords: "Python, Pandas, PyTorch, LangChain, NLTK, spaCy, Scikit-learn, SHAP, NetworkX, Apache Spark, MongoDB, GAML"
+        keywords: "Python, Pandas, PyTorch, LangChain, NLTK, spaCy, Scikit-learn, SHAP, NetworkX, GeoPandas, Apache Spark, MongoDB, GAML"
 
     Languages:
       - name: Italian

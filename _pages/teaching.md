@@ -30,7 +30,7 @@ Supervision and mentoring of master's students, research fellows, and early-care
   - Sofia Maselli, "An NLP Analysis of Vaccination Campaigns on Twitter and TikTok"
   - Andrea Santoro, "The Spread of Misinformation on Social Media during the Covid-19 Pandemic: A Reddit Case."
 - **2023–2024** — Research assistant tutor, IMMUNE Project, Bocconi University:
-  - Zhina Agamohammadi, "Mapping inequities in global vaccine sentiment research."
+  - Zhina Aghamohammadi, "Mapping inequities in global vaccine sentiment research."
 - **2023** — Master's thesis tutor, MSc in Data Science and Business Analytics, Bocconi University (supervisor: Alessia Melegaro)
   - Domenique Di Cesare, "Computer Vision Food Classification of Instagram User-Generated Content for Predicting Sales during COVID-19."
 - **2022** — Master's thesis tutor, MSc in Data Science and Business Analytics, Bocconi University (supervisor: Alessia Melegaro)

@@ -4,7 +4,7 @@ title: "Foundations of Social Sciences – Module I: Empirical Research Methods 
 description: Computational social science methods, including digital data collection, machine learning, text-as-data approaches, large language models, and social network analysis.
 instructor: Duilio Balsamo
 year: 2025
-term: Ongoing (2025–present)
+term: 2025–2026
 location: Bocconi University, Milan, Italy
 course_id: foundations-of-social-sciences
 ---
