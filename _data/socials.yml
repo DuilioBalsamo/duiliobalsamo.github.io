@@ -7,4 +7,4 @@ github_username: duiliobalsamo # your GitHub username
 linkedin_username: duilio-balsamo-209b0ba8 # https://it.linkedin.com/in/duilio-balsamo-209b0ba8
 # scholar_userid: # your Google Scholar ID, add once you have a public profile
 orcid_id: 0000-0002-9678-5492 # your ORCID iD
-rss_icon: true # comment this line to hide the RSS icon
+# rss_icon: true # uncomment when the blog has posts, the feed is empty without them

@@ -4,6 +4,7 @@ set -euo pipefail
 tmp_dir="$(mktemp -d)"
 tmp_override="${tmp_dir}/comments-test-override.yml"
 tmp_site="${tmp_dir}/site"
+tmp_src="${tmp_dir}/src"
 
 cleanup() {
   rm -rf "${tmp_dir}"
@@ -11,6 +12,7 @@ cleanup() {
 trap cleanup EXIT
 
 cat >"${tmp_override}" <<'YAML'
+disqus_shortname: al-folio
 giscus:
   repo: alshedivat/al-folio
   repo_id: R_kgDOExample
@@ -18,7 +20,12 @@ giscus:
   category_id: DIC_kwDOExample
 YAML
 
-bundle exec jekyll build --config "_config.yml,${tmp_override}" -d "${tmp_site}" >/dev/null
+# The sample posts live in test/fixtures so that they are never published with the site.
+mkdir -p "${tmp_src}"
+tar --exclude=./.git --exclude=./node_modules --exclude=./vendor --exclude=./_site -cf - . | tar -xf - -C "${tmp_src}"
+cp -R test/fixtures/. "${tmp_src}/"
+
+bundle exec jekyll build -s "${tmp_src}" --config "_config.yml,${tmp_override}" -d "${tmp_site}" >/dev/null
 
 giscus_page="${tmp_site}/blog/2022/giscus-comments/index.html"
 disqus_page="${tmp_site}/blog/2015/disqus-comments/index.html"

@@ -4,6 +4,7 @@ set -euo pipefail
 tmp_dir="$(mktemp -d)"
 tmp_override="${tmp_dir}/distill-override.yml"
 tmp_site="${tmp_dir}/site"
+tmp_src="${tmp_dir}/src"
 
 cleanup() {
   rm -rf "${tmp_dir}"
@@ -18,7 +19,12 @@ giscus:
   category_id: DIC_kwDOExample
 YAML
 
-bundle exec jekyll build --config "_config.yml,${tmp_override}" -d "${tmp_site}" >/dev/null
+# The sample posts live in test/fixtures so that they are never published with the site.
+mkdir -p "${tmp_src}"
+tar --exclude=./.git --exclude=./node_modules --exclude=./vendor --exclude=./_site -cf - . | tar -xf - -C "${tmp_src}"
+cp -R test/fixtures/. "${tmp_src}/"
+
+bundle exec jekyll build -s "${tmp_src}" --config "_config.yml,${tmp_override}" -d "${tmp_site}" >/dev/null
 
 distill_page="${tmp_site}/blog/2021/distill/index.html"
 
