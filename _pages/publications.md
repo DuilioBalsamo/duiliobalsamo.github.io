@@ -27,7 +27,7 @@ nav_order: 2
 
 {% bibliography --group_by none --query @phdthesis %}
 
-<h2>In preparation</h2>
+<h2>Submitted and in preparation</h2>
 
 {% bibliography --group_by none --query @misc %}
 
