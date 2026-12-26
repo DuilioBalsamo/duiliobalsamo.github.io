@@ -2,6 +2,7 @@
 // Without JavaScript the page still shows the full list. Data: _data/research.yml
 (() => {
   const { axes, projects, other } = JSON.parse(document.getElementById("research-data").textContent);
+  const trees = JSON.parse(document.getElementById("tree-links").textContent);
   const $ = (id) => document.getElementById(id);
   const esc = (s) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;");
   const RADIUS = [0.03, 0.33, 0.62, 0.92]; // levels 0 to 3, as on the HEAL slide
@@ -55,7 +56,15 @@
     tag.className = "project-tag";
     tag.style.setProperty("--c", `var(--${project.id})`);
     tag.textContent = project.name;
-    body.querySelector(".links").before(tag);
+    const links = body.querySelector(".links");
+    links.before(tag);
+    if (trees.papers.includes(body.id)) {
+      const tree = document.createElement("a");
+      tree.className = "btn btn-sm z-depth-0";
+      tree.href = `${trees.page}#${body.id}`;
+      tree.textContent = "Citation tree";
+      links.append(tree);
+    }
     return { li, id: project.id };
   });
 

@@ -1,0 +1,125 @@
+# Papers with a tree on /citation-trees/, left to right. `key` is the entry in _bibliography/papers.bib.
+# `topics` sets the columns of a single tree, left to right; works.csv refers to them by letter.
+# Each topic has a full name and a short one for phones.
+# Citations: OpenAlex, 26 December 2026.
+- key: gobbo2019toptom
+  id: W2957435157
+  name: TopTom topic tomographies
+  title: "Topic Tomographies (TopTom): a visual approach to distill information from media streams"
+  venue: Computer Graphics Forum
+  year: 2019
+  citations: 5
+  doi: 10.1111/cgf.13714
+  note: OpenAlex counts 5 citations and lists 4 works.
+  topics:
+    F: [Factorisation and clustering, Factorisation]
+    T: [Topic models, Topic models]
+    V: [Visual analytics of text, Visual analytics]
+    S: [Social media dynamics, Social media]
+    O: [Health and opioids, Health]
+- key: balsamo2019echochamber
+  id: W2949660748
+  name: Inside the echo chamber
+  title: "Inside the Echo Chamber: Disentangling network dynamics from polarization"
+  venue: arXiv
+  year: 2019
+  citations: 11
+  doi: 10.48550/arXiv.1906.09076
+  note: OpenAlex counts 11 citations and lists 9 works.
+  topics:
+    I: [Time and information, Time]
+    N: [Networks and influence, Influence]
+    E: [Echo chambers, Echo chambers]
+    P: [Politics and protest online, Politics]
+- key: balsamo2019firsthand
+  id: W2914088878
+  name: Opioid interest on Reddit
+  title: "Firsthand Opiates Abuse on Social Media: Monitoring Geospatial Patterns of Interest Through a Digital Cohort"
+  venue: The World Wide Web Conference
+  year: 2019
+  citations: 46
+  doi: 10.1145/3308558.3313634
+  note: OpenAlex counts 46 citations and lists 45 works. One of them, a physics paper on gravitational charges, is left out as a likely indexing error.
+  topics:
+    Q: [Search and language methods, Search]
+    C: [Reddit and online communities, Communities]
+    S: [Digital traces for health, Digital traces]
+    D: [Drugs on social media, Drugs online]
+    E: [Opioid epidemic, Epidemic]
+- key: balsamo2021patterns
+  id: W3120986017
+  name: Routes and drug tampering
+  title: "Patterns of Routes of Administration and Drug Tampering for Nonmedical Opioid Consumption: Data Mining and Content Analysis of Reddit Discussions"
+  venue: Journal of Medical Internet Research
+  year: 2021
+  citations: 49
+  doi: 10.2196/21212
+  note: OpenAlex counts 49 citations and lists 48 works.
+  topics:
+    L: [Language and computing, Computing]
+    W: [Digital traces and ethics, Digital traces]
+    H: [Online health communities, Communities]
+    D: [Drug use on social media, Drugs online]
+    R: [Routes and tampering, Routes]
+    E: [Opioid epidemic, Epidemic]
+- key: balsamo2023peersupport
+  id: W4380302096
+  name: Peer support in opioid recovery
+  title: The pursuit of peer support for opioid use recovery on Reddit
+  venue: International AAAI Conference on Web and Social Media
+  year: 2023
+  citations: 31
+  doi: 10.1609/icwsm.v17i1.22122
+  topics:
+    M: [Data, methods and ethics, Methods]
+    B: [Online behaviour and influence, Behaviour]
+    P: [Support and disclosure online, Support]
+    D: [Opioid use on social media, Opioids online]
+    T: [Treatment and stigma, Treatment]
+    R: [Peer support and recovery, Recovery]
+- key: balsamo2025vaccinesentiment
+  id: W4415824547
+  name: Vaccine sentiment research
+  title: Mapping inequities in global vaccine sentiment research
+  venue: BMJ Global Health
+  year: 2025
+  citations: 10
+  doi: 10.1136/bmjgh-2024-018587
+  topics:
+    M: [Methods, Methods]
+    B: [Bibliometrics and publishing, Publishing]
+    V: [Vaccine hesitancy, Hesitancy]
+    I: [Immunisation and COVID-19, COVID-19]
+    G: [Global health equity, Equity]
+    F: [Funding and health systems, Funding]
+- key: lucchini2026distancing
+  id: W7160240980
+  name: Distancing at school and work
+  title: Implications for distancing measures on in-person school and work attendance from Italian post-pandemic social contact data
+  venue: Communications Medicine
+  year: 2026
+  citations: 6
+  doi: 10.1038/s43856-026-01543-4
+  topics:
+    S: [Costs of restrictions, Costs]
+    N: [Restrictions and mobility, Restrictions]
+    T: [Transmission models, Models]
+    C: [Social contact surveys, Contacts]
+    X: [Contacts since COVID-19, Since COVID]
+    K: [Epidemics in Italy, Italy]
+    A: [Airborne spread, Airborne]
+- key: offeddu2026framework
+  id: W4414973921
+  name: Behavioural data for epidemic models
+  title: "Developing an Interdisciplinary Framework for Behavioral Data Collection to Advance Coupled Behavioral-Epidemic Models: Cross-Sectional Study in 6 European Countries"
+  venue: Journal of Medical Internet Research
+  year: 2026
+  citations: 0
+  doi: 10.2196/102346
+  topics:
+    T: [Theories of behaviour change, Theory]
+    V: [Vaccine acceptance, Vaccines]
+    P: [Protective behaviour and risk, Protection]
+    D: [Behaviour in epidemic models, Models]
+    C: [Contact and behaviour surveys, Surveys]
+    L: [Policy and ethics, Policy]

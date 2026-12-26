@@ -22,6 +22,8 @@ I trained as a physicist of complex systems and now work on questions from the s
 
 <h2>Papers and work in progress</h2>
 
+<p>The published papers also have a <a href="{{ '/citation-trees/' | relative_url }}">citation tree</a>, which shows the research each one grows from and the research that grows from it.</p>
+
 <div class="chips" id="chips" role="group" aria-label="Filter by project"></div>
 <div class="about-project" id="about-project" aria-live="polite"></div>
 
@@ -35,4 +37,5 @@ I trained as a physicist of complex systems and now work on questions from the s
 </div>
 
 <script type="application/json" id="research-data">{{ site.data.research | jsonify }}</script>
+<script type="application/json" id="tree-links">{"page": {{ '/citation-trees/' | relative_url | jsonify }}, "papers": {{ site.data.citation_trees.papers | map: 'key' | jsonify }}}</script>
 <script src="{{ '/assets/js/research.js' | relative_url }}?v={{ site.time | date: '%s' }}" defer></script>
