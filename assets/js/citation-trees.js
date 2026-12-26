@@ -61,7 +61,7 @@
     Object.entries(attributes).forEach(([key, value]) => node.setAttribute(key, value));
     return node;
   };
-  const radius = (citations, scale) => scale * (3.5 + 3.1 * Math.log10(1 + citations));
+  const radius = (citations, scale) => scale * (3.7 + 2.5 * Math.log10(1 + citations));
   const clamp = (value, low, high) => Math.max(low, Math.min(high, value));
   const wrap = (text, fits) => {
     const lines = [""];
